@@ -1,6 +1,6 @@
 context:
   name: visionworkbench
-  version: "3.7.2"
+  version: "3.8.0"
 
 package:
   name: ${{ name|lower }}
@@ -8,10 +8,10 @@ package:
 
 source:
   url: https://github.com/visionworkbench/visionworkbench/archive/refs/tags/${{ version }}.zip
-  sha256: f4c4f5009f63376bc29983103ae3a04e8cadd45014e47c9f828bafcb520b2222
+  sha256: ca763631e2a57c985d15de0cbaec17df9227df7bc10be1d37a92dc0da62950f7
 
 build:
-  number: 1
+  number: 0
   skip: win
   script: build.sh
 
